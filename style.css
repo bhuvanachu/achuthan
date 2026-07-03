@@ -1,0 +1,486 @@
+/* =========================
+   GLOBAL
+========================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:linear-gradient(
+    135deg,
+    #050510,
+    #12051f,
+    #1b0b33,
+    #2b0d4a);
+    min-height:100vh;
+    color:white;
+    overflow-x:hidden;
+}
+
+/* =========================
+   SCREENS
+========================= */
+
+.screen{
+    display:none;
+    min-height:100vh;
+    padding:30px;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+    text-align:center;
+}
+
+.screen.active{
+    display:flex;
+}
+
+/* =========================
+   GLASS CARD
+========================= */
+
+.glass-card{
+
+    width:90%;
+    max-width:700px;
+
+    background:rgba(255,255,255,0.08);
+
+    backdrop-filter:blur(15px);
+
+    border:1px solid rgba(255,255,255,0.15);
+
+    border-radius:25px;
+
+    padding:40px;
+
+    box-shadow:
+    0 0 40px rgba(255,0,150,0.2);
+}
+
+/* =========================
+   HEADINGS
+========================= */
+
+h1{
+    font-size:3rem;
+    margin-bottom:20px;
+}
+
+h2{
+    margin:15px 0;
+}
+
+.subtitle{
+    opacity:0.8;
+    margin-bottom:20px;
+}
+
+/* =========================
+   INPUT
+========================= */
+
+input{
+
+    width:100%;
+    padding:15px;
+
+    border:none;
+
+    border-radius:15px;
+
+    margin:20px 0;
+
+    outline:none;
+
+    font-size:16px;
+}
+
+/* =========================
+   BUTTONS
+========================= */
+
+button{
+
+    padding:14px 30px;
+
+    border:none;
+
+    border-radius:30px;
+
+    cursor:pointer;
+
+    font-size:16px;
+
+    font-weight:600;
+
+    margin-top:15px;
+
+    background:linear-gradient(
+    45deg,
+    #ff4da6,
+    #ff66cc);
+
+    color:white;
+
+    transition:0.4s;
+}
+
+button:hover{
+
+    transform:translateY(-3px);
+
+    box-shadow:
+    0 0 20px #ff4da6;
+}
+
+/* =========================
+   MEMORY VAULT
+========================= */
+
+.vault-grid{
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(250px,1fr));
+
+    gap:20px;
+
+    width:100%;
+
+    max-width:1000px;
+
+    margin:40px auto;
+}
+
+.vault-card{
+
+    background:rgba(255,255,255,0.08);
+
+    padding:25px;
+
+    border-radius:20px;
+
+    cursor:pointer;
+
+    transition:0.4s;
+}
+
+.vault-card:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:
+    0 0 25px #ff4da6;
+}
+
+/* =========================
+   QUIZ
+========================= */
+
+.quiz{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:15px;
+}
+
+/* =========================
+   GALLERY
+========================= */
+
+.gallery{
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(220px,1fr));
+
+    gap:25px;
+
+    width:100%;
+
+    max-width:1200px;
+
+    margin-top:30px;
+}
+
+.gallery img{
+
+    width:100%;
+
+    height:320px;
+
+    object-fit:cover;
+
+    border-radius:15px;
+
+    transition:0.5s;
+
+    transform:rotate(-2deg);
+}
+
+.gallery img:hover{
+
+    transform:
+    scale(1.08)
+    rotate(0deg);
+
+    box-shadow:
+    0 0 30px #ff66cc;
+}
+
+/* =========================
+   GIFT ROOM
+========================= */
+
+.gift-grid{
+
+    display:flex;
+
+    gap:25px;
+
+    flex-wrap:wrap;
+
+    justify-content:center;
+
+    margin:40px 0;
+}
+
+.gift{
+
+    font-size:70px;
+
+    cursor:pointer;
+
+    transition:0.4s;
+}
+
+.gift:hover{
+
+    transform:
+    scale(1.2)
+    rotate(8deg);
+}
+
+#giftMessage{
+
+    min-height:60px;
+
+    font-size:20px;
+
+    margin-top:20px;
+}
+
+/* =========================
+   STARS
+========================= */
+
+.stars-container{
+
+    display:flex;
+
+    gap:30px;
+
+    flex-wrap:wrap;
+
+    justify-content:center;
+
+    margin-top:40px;
+}
+
+.star{
+
+    font-size:50px;
+
+    cursor:pointer;
+
+    transition:0.4s;
+}
+
+.star:hover{
+
+    transform:scale(1.4);
+
+    text-shadow:
+    0 0 20px gold;
+}
+
+#wishBox{
+
+    margin-top:30px;
+
+    font-size:22px;
+
+    min-height:50px;
+}
+
+/* =========================
+   LETTER
+========================= */
+
+#letter{
+
+    font-size:20px;
+
+    line-height:2;
+
+    text-align:left;
+
+    white-space:pre-line;
+}
+
+/* =========================
+   COUNTER
+========================= */
+
+#daysCounter{
+
+    font-size:2.5rem;
+
+    color:#ff66cc;
+
+    margin-top:20px;
+}
+
+/* =========================
+   FINALE
+========================= */
+
+.finale{
+
+    text-align:center;
+
+    animation:
+    glow 2s infinite alternate;
+}
+
+.love{
+
+    color:#ff66cc;
+
+    margin-top:25px;
+}
+
+@keyframes glow{
+
+    from{
+        text-shadow:
+        0 0 10px #ff4da6;
+    }
+
+    to{
+        text-shadow:
+        0 0 35px #ff4da6,
+        0 0 60px #ff66cc;
+    }
+}
+
+/* =========================
+   POPUP
+========================= */
+
+.popup{
+
+    position:fixed;
+
+    inset:0;
+
+    background:
+    rgba(0,0,0,0.8);
+
+    display:none;
+
+    justify-content:center;
+
+    align-items:center;
+
+    z-index:999;
+}
+
+.popup-content{
+
+    width:90%;
+
+    max-width:500px;
+
+    background:#1b0b33;
+
+    padding:30px;
+
+    border-radius:20px;
+}
+
+/* =========================
+   FLOATING HEARTS
+========================= */
+
+#hearts-container{
+
+    position:fixed;
+
+    inset:0;
+
+    pointer-events:none;
+
+    overflow:hidden;
+}
+
+.heart{
+
+    position:absolute;
+
+    color:#ff66cc;
+
+    animation:
+    floatHeart 8s linear infinite;
+}
+
+@keyframes floatHeart{
+
+    from{
+        transform:
+        translateY(100vh);
+        opacity:1;
+    }
+
+    to{
+        transform:
+        translateY(-100px);
+        opacity:0;
+    }
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media(max-width:768px){
+
+    h1{
+        font-size:2rem;
+    }
+
+    h2{
+        font-size:1.2rem;
+    }
+
+    .glass-card{
+        padding:25px;
+    }
+
+    .gallery img{
+        height:250px;
+    }
+
+    #daysCounter{
+        font-size:1.8rem;
+    }
+}

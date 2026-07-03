@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MY THANGAPILAI ❤️</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- Floating Hearts -->
+<div id="hearts-container"></div>
+
+<!-- Background Music -->
+<audio id="bgMusic" loop>
+    <source src="music/music.mpeg" type="audio/mpeg">
+</audio>
+
+<!-- SCREEN 1 -->
+<section class="screen active" id="screen1">
+
+    <div class="glass-card">
+
+        <h1>🔒 Story Of Achuthan ❤️</h1>
+
+        <p class="subtitle">
+            Confidential Birthday Mission
+        </p>
+
+        <input
+            type="password"
+            id="password"
+            placeholder="Enter Secret Password"
+        >
+
+        <button onclick="checkPassword()">
+            Begin Journey
+        </button>
+
+    </div>
+
+</section>
+
+<!-- SCREEN 2 -->
+<section class="screen" id="screen2">
+
+    <div class="glass-card">
+
+        <h1>Happy Birthday Achuthan ❤️</h1>
+
+        <h2>My Boy ❤️</h2>
+
+        <h2>My Venna ❤️</h2>
+
+        <h2>My Thangapilai ❤️</h2>
+
+        <p>
+            Today is not just your birthday...
+            it is a celebration of all the beautiful
+            memories we created together.
+        </p>
+
+        <button onclick="nextScreen(3)">
+            Continue ❤️
+        </button>
+
+    </div>
+
+</section>
+
+<!-- SCREEN 3 MEMORY VAULT -->
+
+<section class="screen" id="screen3">
+
+    <h1>🔐 Memory Vault</h1>
+
+    <div class="vault-grid">
+
+        <div class="vault-card"
+             onclick="openMemory(
+             'First Conversation ❤️',
+             'Every beautiful story starts with one message.'
+             )">
+
+             🔐 First Conversation
+
+        </div>
+
+        <div class="vault-card"
+             onclick="openMemory(
+             'Temple Days ❤️',
+             'The temple visits became some of my favorite memories.'
+             )">
+
+             🔐 Temple Days
+
+        </div>
+
+        <div class="vault-card"
+             onclick="openMemory(
+             'Our Secret Memory ❤️',
+             'A beautiful memory that only we know.can you guess what is that?.'
+             )">
+
+             🔐 Secret Memory
+
+        </div>
+
+        <div class="vault-card"
+             onclick="openMemory(
+             'Laughing Together ❤️',
+             'Your smile always makes my day brighter.'
+             )">
+
+             🔐 Our Laughs
+
+        </div>
+
+        <div class="vault-card"
+             onclick="openMemory(
+             'Future Dreams ❤️',
+             'Many more memories are waiting for us.'
+             )">
+
+             🔐 Future Dreams
+
+        </div>
+
+    </div>
+
+    <button onclick="nextScreen(4)">
+        Next ❤️
+    </button>
+
+</section>
+
+<!-- SCREEN 4 QUIZ -->
+
+<section class="screen" id="screen4">
+
+    <div class="glass-card">
+
+        <h1>🎮 How Well Do You Know Us?</h1>
+
+        <div class="quiz">
+
+            <p>What nickname does she call you most?</p>
+
+            <button onclick="correctAnswer()">
+                Thangapilai
+            </button>
+
+            <button onclick="wrongAnswer()">
+                Boss
+            </button>
+
+            <button onclick="wrongAnswer()">
+                Hero
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- SCREEN 5 POLAROID WALL -->
+
+<section class="screen" id="screen5">
+
+    <h1>📸 Our Memory Wall</h1>
+
+    <div class="gallery">
+
+        <img src="images/pic1.jpeg">
+
+        <img src="images/pic2.jpeg">
+
+        <img src="images/pic3.jpeg">
+
+        <img src="images/pic4.jpeg">
+
+        <img src="images/pic5.jpeg">
+
+        <img src="images/pic6.jpeg">
+
+    </div>
+
+    <button onclick="nextScreen(6)">
+        Continue ❤️
+    </button>
+
+</section>
+
+<!-- SCREEN 6 GIFT ROOM -->
+
+<section class="screen" id="screen6">
+
+    <h1>🎁 Gift Room</h1>
+
+    <div class="gift-grid">
+
+        <div class="gift" onclick="giftMessage(1)">
+            🎁
+        </div>
+
+        <div class="gift" onclick="giftMessage(2)">
+            🎁
+        </div>
+
+        <div class="gift" onclick="giftMessage(3)">
+            🎁
+        </div>
+
+        <div class="gift" onclick="giftMessage(4)">
+            🎁
+        </div>
+
+        <div class="gift" onclick="giftMessage(5)">
+            🎁
+        </div>
+
+    </div>
+
+    <div id="giftMessage"></div>
+
+    <button onclick="nextScreen(7)">
+        Continue ❤️
+    </button>
+
+</section>
+
+<!-- SCREEN 7 STARRY NIGHT -->
+
+<section class="screen" id="screen7">
+
+    <h1>✨ Wishes Hidden In The Stars ✨</h1>
+
+    <div class="stars-container">
+
+        <span class="star" onclick="showWish('You are my safe place ❤️')">⭐</span>
+
+        <span class="star" onclick="showWish('You make me smile ❤️')">⭐</span>
+
+        <span class="star" onclick="showWish('I am lucky to have you ❤️')">⭐</span>
+
+        <span class="star" onclick="showWish('Happy Birthday My Boy ❤️')">⭐</span>
+
+        <span class="star" onclick="showWish('Forever my Thangapilai ❤️')">⭐</span>
+
+    </div>
+
+    <div id="wishBox"></div>
+
+    <button onclick="nextScreen(8)">
+        Continue ❤️
+    </button>
+
+</section>
+
+<!-- SCREEN 8 LETTER -->
+
+<section class="screen" id="screen8">
+
+    <div class="glass-card">
+
+        <h1>💌 A Letter For You</h1>
+
+        <p id="letter"></p>
+
+        <button onclick="nextScreen(9)">
+            Continue ❤️
+        </button>
+
+    </div>
+
+</section>
+
+<!-- SCREEN 9 COUNTER -->
+
+<section class="screen" id="screen9">
+
+    <div class="glass-card">
+
+        <h1>⏳ Our Journey</h1>
+
+        <h2 id="daysCounter"></h2>
+
+        <button onclick="nextScreen(10)">
+            Final Surprise ❤️
+        </button>
+
+    </div>
+
+</section>
+
+<!-- SCREEN 10 FINALE -->
+
+<section class="screen" id="screen10">
+
+    <div class="finale">
+
+        <h1>🎂 Happy Birthday Achuthan ❤️</h1>
+
+        <h2>To My Boy ❤️</h2>
+
+        <h2>To My Venna ❤️</h2>
+
+        <h2>To My Thangapilai ❤️</h2>
+
+        <h1 class="love">
+            I LOVE YOU ❤️
+        </h1>
+
+        <p>
+            Forever Yours,
+            Bhuvana ❤️
+        </p>
+
+        <button onclick="launchConfetti()">
+            🎉 Celebrate 🎉
+        </button>
+
+    </div>
+
+</section>
+
+<!-- POPUP -->
+
+<div id="memoryPopup" class="popup">
+
+    <div class="popup-content">
+
+        <h2 id="popupTitle"></h2>
+
+        <p id="popupText"></p>
+
+        <button onclick="closePopup()">
+            Close
+        </button>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
